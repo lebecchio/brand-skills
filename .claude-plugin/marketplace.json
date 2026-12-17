@@ -1,0 +1,12 @@
+{
+  "name": "brand-skills",
+  "owner": { "name": "Brand Skills" },
+  "plugins": [
+    {
+      "name": "brand-skills",
+      "source": "./",
+      "description": "Agentic skills and workflows for brand teams.",
+      "version": "0.1.0"
+    }
+  ]
+}

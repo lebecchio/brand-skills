@@ -1,0 +1,28 @@
+{
+  "categories": {
+    "partnerships": "Partnerships",
+    "strategy": "Strategy and roadmaps",
+    "project-management": "Project management",
+    "measurement": "Measurement"
+  },
+  "skills": {
+    "brand-project-plan": {
+      "title": "Brand project plan",
+      "summary": "Turn a brand initiative into a clear plan with phases, milestones, owners and risks.",
+      "category": "project-management",
+      "order": 1,
+      "status": "placeholder",
+      "inputs": ["Project goal", "Timeline and budget", "Team and stakeholders"],
+      "output": "A phased plan with milestones, owners and risks"
+    },
+    "brand-fit-evaluation": {
+      "title": "Brand fit evaluation",
+      "summary": "Score how well a collaboration proposal fits your brand, your audience and your vision.",
+      "category": "partnerships",
+      "order": 2,
+      "status": "placeholder",
+      "inputs": ["Target audience", "Brand vision and ideas", "The proposal"],
+      "output": "A scored assessment of the proposal's fit, with reasoning"
+    }
+  }
+}
